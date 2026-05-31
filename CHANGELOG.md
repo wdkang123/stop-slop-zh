@@ -2,14 +2,15 @@
 
 ## Unreleased
 
-- Added technical blog specialty guide
-- Added project report specialty guide
-- Added personal essay specialty guide
-- Added product analysis specialty guide
-- Added native Chinese AI-prose pattern guide
-- Added native Chinese before/after examples
-- Added 52 before/after examples after v0.1.0, bringing the repository total to 64
-- Linked specialty references from README and SKILL.md
+- Reworked `SKILL.md` into a shorter Skill entry point
+- Reworked README as a Skill project homepage
+- Moved genre rules under `references/genres/`
+- Added `references/false-positives.zh.md`
+- Reworked phrase and structure references into judgment tables
+- Added social media genre guidance
+- Added `docs/SKILL-DESIGN.zh.md`
+- Tightened contribution requirements around false positives and genre fit
+- Removed outdated blog sample pair from `samples/`
 
 ## v0.1.0
 

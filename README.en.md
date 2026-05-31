@@ -2,86 +2,73 @@
 
 [中文](README.md) | [English](README.en.md)
 
-A Chinese AI-prose cleanup rulebook. It helps remove model-like phrasing, public-account rhetoric, summary voice, fake profundity, business jargon, and over-structured rhythm from Chinese writing.
+A Chinese LLM writing skill for reducing predictable model voice, template prose, public-account rhetoric, report boilerplate, fake depth, and vague abstraction.
 
-`stop-slop-zh` is an LLM Skill / Prompt Rules / Style Guide for Chinese prose. It does not try to make every text short, cold, sharp, or casual. It tries to keep facts, judgment, scenes, constraints, and author voice while cutting template-like filler.
+`stop-slop-zh` is not an AI detector. It does not judge who wrote the text. It helps LLMs write and edit Chinese prose with fewer predictable AI patterns.
 
-Inspired by [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop). This project focuses on Chinese prose and is not a direct translation.
+Inspired by [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop), but not a direct translation. Chinese AI slop has different patterns.
 
 ## What This Is
 
-Use this repository as a Chinese writing skill for LLMs. It can guide edits for Chinese blogs, technical posts, product analysis, project reports, personal essays, social posts, and long-form notes.
+`stop-slop-zh` is a Chinese writing Skill for LLMs. It guides models when drafting, editing, rewriting, polishing, or reviewing Chinese prose.
 
-It can be used with:
+It is useful for:
 
-- Claude Skills
-- Claude Project Knowledge
-- ChatGPT Custom Instructions
-- Cursor Rules
-- Codex task prompts
-- Gemini CLI or other agent system prompts
-- Chinese blog rewriting
-- Technical article editing
-- Product analysis editing
-- Report cleanup
-- Personal essay cleanup
+- Chinese technical blogs
+- Project reports and weekly updates
+- Product analysis and strategy documents
+- Personal essays and retrospectives
+- Social posts
+- README files, docs, and formal material
 
-## What It Catches
+Chinese AI slop is not only about a few suspicious words. It is often a habit of expression: no scene, no actor, no object, no constraint, but a familiar structure that creates a false sense of completeness.
 
-- Throat-clearing Chinese openings
-- Fake profundity
-- Public-account style elevation
-- Summary voice
-- Business jargon
-- Abstract noun stacking
-- Over-structured rhythm
-- Mechanical three-part structure
-- Overuse of “what / why / how”
-- Vague introductions in technical articles
-- Empty product-strategy language
-- Native Chinese internet headline voice
-- Knowledge-blogger voice
+## What This Catches
+
+- Empty openings
+- Fake depth
 - Chinese report boilerplate
+- Business jargon
+- Vague technical-blog introductions
+- Empty product-strategy language
+- Public-account style elevation
 - Fake conversational fillers
-- Uniform paragraph rhythm
-- Sentences with no person, action, or scene
+- Mechanical article structures
+- Sentences without actors, actions, constraints, or tradeoffs
 
-These are not banned words. Many phrases are valid in the right context. The problem is when they replace concrete information.
+These are not banned words. The question is whether the expression replaces facts, actions, boundaries, or judgment.
+
+## What This Is Not
+
+- Not an AI detector
+- Not a Chinese banned-word list
+- Not a polishing tool
+- Not a paraphrasing tool
+- Not a viral-title generator
+- Not a shortening tool
+- Not a tool that forces every Chinese text into one sharp style
+
+Formal writing can remain formal. Technical terms should stay. Personal writing can keep emotion and hesitation.
 
 ## Quick Start
 
 Option 1: Copy `SKILL.md` into your LLM system prompt or custom instructions.
 
-Option 2: Use the whole `stop-slop-zh` folder as a Claude Skill. `SKILL.md` contains the core instructions, and `references/` provides deeper rules on demand.
+Option 2: Use the whole repository as a Claude Skill. `SKILL.md` is the entry point, and `references/` is loaded only when needed.
 
-Option 3: In Cursor or Codex, reference it like this:
+Option 3: In Cursor or Codex:
 
 ```text
 Please read stop-slop-zh/SKILL.md and follow the rules under references/ when editing Chinese text.
 ```
 
-Option 4: Use a one-off prompt:
+Option 4: One-off prompt:
 
 ```text
-Please clean the AI-like Chinese prose in the following text according to stop-slop-zh. Only change expression; do not change facts.
+Please clean the AI-like Chinese prose below according to stop-slop-zh. Only change expression; do not change facts or genre.
 ```
 
-For detailed setup instructions and copyable prompts, see [docs/USAGE.en.md](docs/USAGE.en.md). The Chinese guide is [docs/USAGE.zh.md](docs/USAGE.zh.md).
-
-## Specialized Guides
-
-v0.2.0 starts adding focused domain guides. Available now:
-
-- [Technical blog guide](references/tech-blog.zh.md)
-- [Technical blog before/after examples](references/examples-tech.zh.md)
-- [Project report guide](references/report.zh.md)
-- [Project report before/after examples](references/examples-report.zh.md)
-- [Personal essay guide](references/personal-essay.zh.md)
-- [Personal essay before/after examples](references/examples-personal.zh.md)
-- [Product analysis guide](references/product-analysis.zh.md)
-- [Product analysis before/after examples](references/examples-product.zh.md)
-- [Native Chinese pattern guide](references/native-chinese.zh.md)
-- [Native Chinese before/after examples](references/examples-native.zh.md)
+See [docs/USAGE.en.md](docs/USAGE.en.md), [docs/USAGE.zh.md](docs/USAGE.zh.md), and [docs/SKILL-DESIGN.zh.md](docs/SKILL-DESIGN.zh.md) for more detail.
 
 ## Example
 
@@ -93,84 +80,57 @@ After:
 
 > 最近很多开发者开始试 AI Agent。问题不在于它是不是“趋势”，而在于它能不能真的替你完成一段工作：读文件、改代码、跑测试、提交结果。本文只讨论一件事：AI Agent 在开发场景里到底能落到哪一步。
 
-## Scoring
-
-Score each text on five dimensions, 1-10 each, for a total of 50:
-
-- Directness
-- Specificity
-- Rhythm
-- Human Voice
-- Density
-
-Interpretation:
-
-- 43-50: publishable
-- 35-42: needs local edits
-- 25-34: rewrite key sections
-- Below 25: rewrite the whole piece
-
-See [references/scoring.zh.md](references/scoring.zh.md) for the full rubric.
-
-## What This Is Not
-
-- Not a Chinese polish tool
-- Not a viral-title generator
-- Not a paraphrasing or plagiarism tool
-- Not a sensitive-word filter
-- Not an anti-AI tool
-- Not a shortening tool
-- Not a tool that forces every text into one style
-
-## Project Structure
+## Skill Structure
 
 ```text
 stop-slop-zh/
-  .github/
-    ISSUE_TEMPLATE/
-    PULL_REQUEST_TEMPLATE.md
+  SKILL.md
   README.md
   README.en.md
   LICENSE
-  SKILL.md
-  CHANGELOG.md
-  CONTRIBUTING.md
-  ROADMAP.md
-  docs/
-    USAGE.zh.md
-    USAGE.en.md
   references/
     phrases.zh.md
     structures.zh.md
     examples.zh.md
+    false-positives.zh.md
     scoring.zh.md
-    domain-guides.zh.md
-    tech-blog.zh.md
-    examples-tech.zh.md
-    report.zh.md
-    examples-report.zh.md
-    personal-essay.zh.md
-    examples-personal.zh.md
-    product-analysis.zh.md
-    examples-product.zh.md
-    native-chinese.zh.md
-    examples-native.zh.md
+    genres/
+      tech-blog.zh.md
+      report.zh.md
+      personal-essay.zh.md
+      product-analysis.zh.md
+      social-media.zh.md
   samples/
-    blog.before.md
-    blog.after.md
     tech.before.md
     tech.after.md
     report.before.md
     report.after.md
     personal.before.md
     personal.after.md
+  docs/
+    USAGE.zh.md
+    USAGE.en.md
+    SKILL-DESIGN.zh.md
 ```
+
+## Chinese-Specific Patterns
+
+This project does not mechanically translate English AI-writing rules. It focuses on patterns that appear in Chinese prose:
+
+- Chinese internet headline voice
+- Public-account rhetoric
+- Report boilerplate
+- Product-plan jargon
+- Fake conversational fillers
+- Correct but empty formal statements
+
+See [references/phrases.zh.md](references/phrases.zh.md), [references/structures.zh.md](references/structures.zh.md), and [references/false-positives.zh.md](references/false-positives.zh.md).
 
 ## Contributing
 
-Contributions are welcome: phrases, structural patterns, before/after examples, domain guides, and false-positive reports.
+Please do not submit “this word is AI” by itself. A good contribution explains why the expression may be a problem, when it should be removed, when it should be kept, and includes before/after examples.
 
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) first. A good contribution explains the problem, gives a better rewrite, and notes where the phrase or structure may still be valid.
+See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

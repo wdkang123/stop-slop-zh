@@ -2,6 +2,8 @@
 
 这些示例展示“只改表达，不改事实”的方向。好的改写不是单纯变短，而是让句子重新带上对象、动作、边界和判断。
 
+本文件保留通用示例。更细的历史示例库仍保留在 `references/examples-tech.zh.md`、`references/examples-report.zh.md`、`references/examples-personal.zh.md`、`references/examples-product.zh.md` 和 `references/examples-native.zh.md`，但 `SKILL.md` 默认不加载它们。
+
 ## Example 1: 技术博客开头
 
 Before:
@@ -265,4 +267,3 @@ Why better:
 - 已完成和未完成清楚
 - 阻塞原因明确
 - 下一步有时间点
-
