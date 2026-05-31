@@ -53,6 +53,8 @@ stop-slop-zh/
 - `references/examples-personal.zh.md`
 - `references/product-analysis.zh.md`
 - `references/examples-product.zh.md`
+- `references/native-chinese.zh.md`
+- `references/examples-native.zh.md`
 
 Project instructions 可以写：
 
@@ -101,6 +103,12 @@ Project instructions 可以写：
 
 ```text
 请优先参考 references/product-analysis.zh.md 和 references/examples-product.zh.md。
+```
+
+如果你担心文本只是把英文去 AI 味规则翻译成中文，可以额外要求：
+
+```text
+请优先参考 references/native-chinese.zh.md 和 references/examples-native.zh.md，按中文互联网、中文汇报、公众号、知识博主和产品方案语境判断，不要照搬英文 AI 写作规则。
 ```
 
 ## Gemini CLI / 其他 Agent

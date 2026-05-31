@@ -6,7 +6,9 @@
 - Added project report specialty guide
 - Added personal essay specialty guide
 - Added product analysis specialty guide
-- Added 40 focused before/after examples toward v0.2.0
+- Added native Chinese AI-prose pattern guide
+- Added native Chinese before/after examples
+- Added 52 before/after examples after v0.1.0, bringing the repository total to 64
 - Linked specialty references from README and SKILL.md
 
 ## v0.1.0

@@ -53,6 +53,8 @@ Upload these files to Project Knowledge:
 - `references/examples-personal.zh.md`
 - `references/product-analysis.zh.md`
 - `references/examples-product.zh.md`
+- `references/native-chinese.zh.md`
+- `references/examples-native.zh.md`
 
 Project instructions:
 
@@ -101,6 +103,12 @@ For product analysis, you can explicitly ask the model to load:
 
 ```text
 Please prioritize references/product-analysis.zh.md and references/examples-product.zh.md.
+```
+
+If you want to avoid mechanically translating English anti-AI-writing rules into Chinese, add:
+
+```text
+Please prioritize references/native-chinese.zh.md and references/examples-native.zh.md. Judge by native Chinese internet, report, public-account, knowledge-blogger, and product-plan prose patterns instead of copying English AI-writing rules.
 ```
 
 ## Gemini CLI / Other Agents

@@ -39,6 +39,10 @@ It can be used with:
 - Overuse of “what / why / how”
 - Vague introductions in technical articles
 - Empty product-strategy language
+- Native Chinese internet headline voice
+- Knowledge-blogger voice
+- Chinese report boilerplate
+- Fake conversational fillers
 - Uniform paragraph rhythm
 - Sentences with no person, action, or scene
 
@@ -76,6 +80,8 @@ v0.2.0 starts adding focused domain guides. Available now:
 - [Personal essay before/after examples](references/examples-personal.zh.md)
 - [Product analysis guide](references/product-analysis.zh.md)
 - [Product analysis before/after examples](references/examples-product.zh.md)
+- [Native Chinese pattern guide](references/native-chinese.zh.md)
+- [Native Chinese before/after examples](references/examples-native.zh.md)
 
 ## Example
 
@@ -147,6 +153,8 @@ stop-slop-zh/
     examples-personal.zh.md
     product-analysis.zh.md
     examples-product.zh.md
+    native-chinese.zh.md
+    examples-native.zh.md
   samples/
     blog.before.md
     blog.after.md

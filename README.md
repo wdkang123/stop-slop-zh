@@ -41,6 +41,10 @@ Inspired by [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop).
 - “是什么/为什么/怎么做”滥用
 - 技术文章空泛介绍
 - 产品分析空话
+- 中文互联网标题腔
+- 知识博主腔
+- 报告套话
+- 伪口语和伪真诚
 - 过度均匀的段落节奏
 - 没有人、没有动作、没有场景的句子
 
@@ -78,6 +82,8 @@ v0.2.0 开始增加专项规则。当前已有：
 - [个人博客/随笔 before/after](references/examples-personal.zh.md)
 - [产品分析专项规则](references/product-analysis.zh.md)
 - [产品分析 before/after](references/examples-product.zh.md)
+- [中文本土 AI 味规则](references/native-chinese.zh.md)
+- [中文本土 AI 味 before/after](references/examples-native.zh.md)
 
 ## Example
 
@@ -149,6 +155,8 @@ stop-slop-zh/
     examples-personal.zh.md
     product-analysis.zh.md
     examples-product.zh.md
+    native-chinese.zh.md
+    examples-native.zh.md
   samples/
     blog.before.md
     blog.after.md

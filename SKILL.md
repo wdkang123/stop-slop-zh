@@ -53,6 +53,9 @@ description: Remove AI-generated patterns from Chinese prose. Use when writing, 
 12. 个人文章优先真实。
 不要强行积极，不要强行完整，不要把一个具体夜晚改成“人生阶段的觉醒”。
 
+13. 中文优先，不照搬英文规则。
+不要把英文 AI writing tells 机械翻译成中文规则。中文 AI 味更多来自公众号腔、报告腔、知识博主腔、小红书/种草腔、产品方案黑话和中文互联网标题腔。判断时以中文读者的真实语感为准。
+
 ## Workflow
 
 当用户要求你清洗中文 AI 味时：
@@ -122,8 +125,11 @@ description: Remove AI-generated patterns from Chinese prose. Use when writing, 
 - references/examples-personal.zh.md
 - references/product-analysis.zh.md
 - references/examples-product.zh.md
+- references/native-chinese.zh.md
+- references/examples-native.zh.md
 
 如果文本是技术博客，优先读取 `references/tech-blog.zh.md` 和 `references/examples-tech.zh.md`。
 如果文本是项目汇报，优先读取 `references/report.zh.md` 和 `references/examples-report.zh.md`。
 如果文本是个人博客或随笔，优先读取 `references/personal-essay.zh.md` 和 `references/examples-personal.zh.md`。
 如果文本是产品分析，优先读取 `references/product-analysis.zh.md` 和 `references/examples-product.zh.md`。
+如果需要判断中文本土 AI 味，优先读取 `references/native-chinese.zh.md` 和 `references/examples-native.zh.md`。
