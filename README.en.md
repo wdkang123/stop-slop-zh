@@ -10,6 +10,8 @@ A Chinese LLM writing skill for reducing predictable model voice, template prose
 
 Inspired by [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop), but not a direct translation. Chinese AI slop has different patterns.
 
+You may also compare it with [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh). This project can learn from its installation guide, usage examples, and quick review checklist while keeping a different boundary: native Chinese Skill, not an AI detector, and not a mechanical translation of English rules.
+
 ## What This Is
 
 `stop-slop-zh` is a Chinese writing Skill for LLMs. It guides models when drafting, editing, rewriting, polishing, or reviewing Chinese prose.
@@ -72,6 +74,7 @@ Please clean the AI-like Chinese prose below according to stop-slop-zh. Only cha
 
 See [docs/USAGE.en.md](docs/USAGE.en.md), [docs/USAGE.zh.md](docs/USAGE.zh.md), and [docs/SKILL-DESIGN.zh.md](docs/SKILL-DESIGN.zh.md) for more detail.
 GitHub repository setup notes are in [docs/GITHUB-SETUP.zh.md](docs/GITHUB-SETUP.zh.md).
+Related project notes are in [docs/RELATED-PROJECTS.zh.md](docs/RELATED-PROJECTS.zh.md).
 
 ## Example
 

@@ -55,6 +55,8 @@ Progressive disclosure 指的是：先加载最少的核心规则，需要时再
 
 所以本项目借鉴原版 stop-slop 的 Skill 形态，不直接翻译它的规则。
 
+同类项目如 Humanizer-zh 对安装说明、使用示例和快速检查清单做得更面向用户。`stop-slop-zh` 可以借鉴这些产品化入口，但不采用“检测 AI 痕迹”或英文规则直译的叙事。详细比较见 `docs/RELATED-PROJECTS.zh.md`。
+
 ## 6. 为什么必须有 false positives
 
 很多表达看起来像 AI 味，但在正确体裁里有真实功能。

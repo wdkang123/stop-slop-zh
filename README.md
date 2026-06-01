@@ -10,6 +10,8 @@
 
 Inspired by [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop), but not a direct translation. Chinese AI slop has different patterns.
 
+也欢迎对比 [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh)。我们会借鉴它在安装说明、使用示例和检查清单上的产品化经验，但保持 `stop-slop-zh` 的边界：中文本土 Skill，不做 AI 检测器，不机械翻译英文规则。
+
 ## What This Is
 
 `stop-slop-zh` 是一个给 LLM 加载的中文写作 Skill。它约束模型在起草、改写、润色、审稿中文内容时，少用熟悉但空泛的模板表达，多保留事实、语气、体裁和作者判断。
@@ -71,6 +73,7 @@ Inspired by [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop),
 
 更多用法见 [docs/USAGE.zh.md](docs/USAGE.zh.md)。设计原则见 [docs/SKILL-DESIGN.zh.md](docs/SKILL-DESIGN.zh.md)。
 GitHub 仓库维护建议见 [docs/GITHUB-SETUP.zh.md](docs/GITHUB-SETUP.zh.md)。
+相关项目和取舍见 [docs/RELATED-PROJECTS.zh.md](docs/RELATED-PROJECTS.zh.md)。
 
 ## Example
 

@@ -6,6 +6,8 @@
 
 把 `SKILL.md` 放进 system prompt、custom instructions、Claude Skill 或项目知识库。
 
+Claude Code Skills 也可以直接使用仓库目录。后续会补更完整的打包和安装说明；当前最稳妥的方式仍然是把 `SKILL.md` 和 `references/` 一起放入可读取上下文。
+
 单次使用：
 
 ```text

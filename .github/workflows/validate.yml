@@ -64,6 +64,7 @@ jobs:
             'docs/USAGE.en.md',
             'docs/SKILL-DESIGN.zh.md',
             'docs/GITHUB-SETUP.zh.md',
+            'docs/RELATED-PROJECTS.zh.md',
             'docs/RELEASE.zh.md',
             'docs/LABELS.zh.md',
           ];

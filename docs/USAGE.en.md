@@ -6,6 +6,8 @@
 
 Put `SKILL.md` into a system prompt, custom instructions, Claude Skill, or project knowledge base.
 
+Claude Code Skills can also use the repository folder directly. A more complete packaging guide may be added later; for now, the most reliable setup is to make `SKILL.md` and `references/` available together.
+
 One-off prompt:
 
 ```text

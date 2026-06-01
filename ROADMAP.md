@@ -44,6 +44,10 @@
 - Cursor rules
 - VS Code snippet
 - Claude Skill 打包说明
+- 更清晰的 Claude Code Skills 安装说明
+- 按场景复制 prompt
+- 快速人工 review checklist
+- 与相关项目的定位对比说明
 
 ## v1.0.0：稳定版
 
