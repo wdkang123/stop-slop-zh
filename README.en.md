@@ -71,6 +71,7 @@ Please clean the AI-like Chinese prose below according to stop-slop-zh. Only cha
 ```
 
 See [docs/USAGE.en.md](docs/USAGE.en.md), [docs/USAGE.zh.md](docs/USAGE.zh.md), and [docs/SKILL-DESIGN.zh.md](docs/SKILL-DESIGN.zh.md) for more detail.
+GitHub repository setup notes are in [docs/GITHUB-SETUP.zh.md](docs/GITHUB-SETUP.zh.md).
 
 ## Example
 
@@ -135,6 +136,7 @@ Please do not submit “this word is AI” by itself. A good contribution explai
 See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 GitHub issue and PR templates are included. Suggested repository About metadata is in [.github/REPOSITORY-METADATA.yml](.github/REPOSITORY-METADATA.yml).
+Release notes are in [docs/RELEASE.zh.md](docs/RELEASE.zh.md), and label notes are in [docs/LABELS.zh.md](docs/LABELS.zh.md).
 
 ## License
 

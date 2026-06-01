@@ -1,0 +1,64 @@
+name: Skill 行为反馈
+description: 反馈模型加载 stop-slop-zh 后过度清洗、清洗不足或体裁不匹配。
+title: "[Behavior] "
+labels: ["skill-behavior", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这个模板用于反馈 Skill 行为，不用于判断文本是不是 AI 写的。
+  - type: dropdown
+    id: behavior_type
+    attributes:
+      label: 问题类型
+      options:
+        - 过度清洗
+        - 清洗不足
+        - 体裁不匹配
+        - 作者声音丢失
+        - 技术/事实边界受损
+        - 其他
+    validations:
+      required: true
+  - type: dropdown
+    id: genre
+    attributes:
+      label: 文本体裁
+      options:
+        - 技术博客
+        - 项目汇报
+        - 个人随笔
+        - 产品分析
+        - 社交媒体
+        - 正式材料
+        - API 文档
+        - 学术摘要
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: 输入片段
+      description: 只贴你有权分享的短片段。
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: 实际输出
+      description: 模型按 stop-slop-zh 改写后的结果。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为
+      description: 说明你希望 Skill 怎样处理。
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: 相关规则文件
+      placeholder: references/false-positives.zh.md, references/genres/tech-blog.zh.md

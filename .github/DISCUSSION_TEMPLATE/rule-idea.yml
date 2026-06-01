@@ -1,0 +1,24 @@
+title: "[Rule idea] "
+labels: ["rule-idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        适合讨论尚不成熟的规则想法。准备好 before/after 后，再开 issue 或 PR。
+  - type: textarea
+    id: pattern
+    attributes:
+      label: 可疑表达或结构
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 中文语境
+      description: 它来自技术博客、公众号、汇报、小红书、产品方案还是其他场景？
+    validations:
+      required: true
+  - type: textarea
+    id: concern
+    attributes:
+      label: 可能的误伤

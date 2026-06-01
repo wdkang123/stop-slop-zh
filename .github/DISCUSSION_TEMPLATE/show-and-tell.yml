@@ -1,0 +1,15 @@
+title: "[Show and tell] "
+labels: ["show-and-tell"]
+body:
+  - type: textarea
+    id: example
+    attributes:
+      label: 使用案例
+      description: 分享你有权公开的短 before/after 或使用方式。
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 观察
+      description: 哪些规则有用？哪些地方需要改进？

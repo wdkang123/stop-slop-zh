@@ -1,0 +1,27 @@
+title: "[Usage] "
+labels: ["usage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        用这个模板讨论如何在 Claude、ChatGPT、Cursor、Codex 或其他 LLM 中使用 stop-slop-zh。
+  - type: input
+    id: tool
+    attributes:
+      label: 使用环境
+      placeholder: Claude Skill / ChatGPT Custom Instructions / Cursor / Codex
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: 你想处理什么文本
+      placeholder: 技术博客、项目汇报、个人随笔、产品分析、社交媒体等。
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: 具体问题
+    validations:
+      required: true

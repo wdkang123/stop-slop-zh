@@ -70,6 +70,7 @@ Inspired by [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop),
 ```
 
 更多用法见 [docs/USAGE.zh.md](docs/USAGE.zh.md)。设计原则见 [docs/SKILL-DESIGN.zh.md](docs/SKILL-DESIGN.zh.md)。
+GitHub 仓库维护建议见 [docs/GITHUB-SETUP.zh.md](docs/GITHUB-SETUP.zh.md)。
 
 ## Example
 
@@ -142,6 +143,7 @@ stop-slop-zh/
 详细要求见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 GitHub issue 和 PR 模板已经内置。仓库 About 信息建议见 [.github/REPOSITORY-METADATA.yml](.github/REPOSITORY-METADATA.yml)。
+发布流程见 [docs/RELEASE.zh.md](docs/RELEASE.zh.md)，标签说明见 [docs/LABELS.zh.md](docs/LABELS.zh.md)。
 
 ## License
 

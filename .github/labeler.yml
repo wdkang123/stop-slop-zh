@@ -1,0 +1,34 @@
+skill:
+  - changed-files:
+      - any-glob-to-any-file:
+          - SKILL.md
+
+documentation:
+  - changed-files:
+      - any-glob-to-any-file:
+          - README.md
+          - README.en.md
+          - docs/**
+          - CHANGELOG.md
+          - ROADMAP.md
+
+references:
+  - changed-files:
+      - any-glob-to-any-file:
+          - references/**
+
+examples:
+  - changed-files:
+      - any-glob-to-any-file:
+          - references/examples*.zh.md
+          - samples/**
+
+github-config:
+  - changed-files:
+      - any-glob-to-any-file:
+          - .github/**
+
+samples:
+  - changed-files:
+      - any-glob-to-any-file:
+          - samples/**

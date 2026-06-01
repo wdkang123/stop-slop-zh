@@ -27,6 +27,23 @@ jobs:
             'README.md',
             'README.en.md',
             'LICENSE',
+            '.github/CODEOWNERS',
+            '.github/CODE_OF_CONDUCT.md',
+            '.github/DISCUSSION_TEMPLATE/rule-idea.yml',
+            '.github/DISCUSSION_TEMPLATE/show-and-tell.yml',
+            '.github/DISCUSSION_TEMPLATE/usage-help.yml',
+            '.github/ISSUE_TEMPLATE/config.yml',
+            '.github/ISSUE_TEMPLATE/docs.yml',
+            '.github/ISSUE_TEMPLATE/skill-behavior.yml',
+            '.github/PULL_REQUEST_TEMPLATE.md',
+            '.github/REPOSITORY-METADATA.yml',
+            '.github/SECURITY.md',
+            '.github/SUPPORT.md',
+            '.github/dependabot.yml',
+            '.github/labeler.yml',
+            '.github/labels.yml',
+            '.github/workflows/labeler.yml',
+            '.github/workflows/validate.yml',
             'references/phrases.zh.md',
             'references/structures.zh.md',
             'references/examples.zh.md',
@@ -44,7 +61,11 @@ jobs:
             'samples/personal.before.md',
             'samples/personal.after.md',
             'docs/USAGE.zh.md',
+            'docs/USAGE.en.md',
             'docs/SKILL-DESIGN.zh.md',
+            'docs/GITHUB-SETUP.zh.md',
+            'docs/RELEASE.zh.md',
+            'docs/LABELS.zh.md',
           ];
 
           const fail = (message) => {
@@ -67,11 +88,13 @@ jobs:
           if (!skill.includes(expectedDescription)) fail('SKILL.md description drifted.');
           if (!skill.includes('not an AI detector')) fail('SKILL.md must state that this is not an AI detector.');
           if (!skill.includes('references/false-positives.zh.md')) fail('SKILL.md must load false positives when needed.');
+          if (!skill.includes('references/genres/social-media.zh.md')) fail('SKILL.md must load social media genre guidance when needed.');
 
           const readme = fs.readFileSync('README.md', 'utf8');
           if (!readme.includes('stop-slop-zh` is not an AI detector')) {
             fail('README.md must clearly state that stop-slop-zh is not an AI detector.');
           }
+          if (!readme.includes('docs/GITHUB-SETUP.zh.md')) fail('README.md must link GitHub setup notes.');
 
           const falsePositives = fs.readFileSync('references/false-positives.zh.md', 'utf8');
           const falsePositiveCount = (falsePositives.match(/^## “/gm) || []).length;

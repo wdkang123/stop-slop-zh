@@ -1,0 +1,32 @@
+name: Release checklist
+description: 跟踪一次版本发布前需要检查的事项。
+title: "[Release] v"
+labels: ["release", "maintenance"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 版本号
+      placeholder: v0.2.0
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 本次发布范围
+      placeholder: Skill 入口重构、false positives、体裁规则等。
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 发布检查
+      options:
+        - label: README 和 README.en 已更新
+        - label: SKILL.md 仍保持 60-100 行
+        - label: references 路径和 SKILL.md 加载说明一致
+        - label: false positives 不少于 20 条
+        - label: samples 能体现 before/after 差异
+        - label: CHANGELOG 已更新
+        - label: Validate docs workflow 通过
+        - label: 没有把项目描述为 AI detector

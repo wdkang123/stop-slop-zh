@@ -1,0 +1,57 @@
+# Suggested labels for repository maintainers.
+# GitHub does not apply this file automatically. Use it as the canonical label list.
+
+- name: skill
+  color: "5319e7"
+  description: Changes to SKILL.md or core Skill behavior
+- name: references
+  color: "1d76db"
+  description: Rules and reference materials
+- name: examples
+  color: "0e8a16"
+  description: Before/after examples or samples
+- name: documentation
+  color: "0075ca"
+  description: README, docs, changelog, roadmap
+- name: false-positive
+  color: "fbca04"
+  description: Over-cleaning or expressions that should be preserved
+- name: skill-behavior
+  color: "d93f0b"
+  description: Feedback about rewrite behavior
+- name: phrase
+  color: "c2e0c6"
+  description: Suspicious Chinese expression or phrase rule
+- name: rules
+  color: "bfdadc"
+  description: Rule changes
+- name: domain-guide
+  color: "bfd4f2"
+  description: Genre-specific guidance
+- name: github-config
+  color: "6f42c1"
+  description: GitHub workflows, templates, or repository configuration
+- name: release
+  color: "0052cc"
+  description: Release preparation
+- name: maintenance
+  color: "cfd3d7"
+  description: Maintenance work
+- name: needs-triage
+  color: "ededed"
+  description: Needs maintainer review
+- name: usage
+  color: "d4c5f9"
+  description: Usage question or discussion
+- name: dependencies
+  color: "0366d6"
+  description: Dependency or GitHub Actions updates
+- name: github-actions
+  color: "2088ff"
+  description: GitHub Actions updates
+- name: good first issue
+  color: "7057ff"
+  description: Good for first-time contributors
+- name: help wanted
+  color: "008672"
+  description: Maintainers would welcome help

@@ -1,0 +1,31 @@
+name: 文档问题
+description: 报告 README、SKILL、references、samples 或 GitHub 配置里的问题。
+title: "[Docs] "
+labels: ["documentation", "needs-triage"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: 文档区域
+      options:
+        - SKILL.md
+        - README
+        - references
+        - samples
+        - docs
+        - .github
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题
+      description: 写清楚哪里不准确、不清楚、过时或有冲突。
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 建议修改
+      description: 如果有具体改法，请写出来。
