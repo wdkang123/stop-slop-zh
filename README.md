@@ -2,6 +2,8 @@
 
 [中文](README.md) | [English](README.en.md)
 
+[![Validate docs](https://github.com/wdkang123/stop-slop-zh/actions/workflows/validate.yml/badge.svg)](https://github.com/wdkang123/stop-slop-zh/actions/workflows/validate.yml)
+
 中文 LLM 写作 Skill，用来减少模型腔、模板腔、公众号腔、报告套话、假深刻和空泛表达。
 
 `stop-slop-zh` is not an AI detector. It does not judge who wrote the text. It helps LLMs write and edit Chinese prose with fewer predictable AI patterns.
@@ -138,6 +140,8 @@ stop-slop-zh/
 - 是否存在误伤风险
 
 详细要求见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+GitHub issue 和 PR 模板已经内置。仓库 About 信息建议见 [.github/REPOSITORY-METADATA.yml](.github/REPOSITORY-METADATA.yml)。
 
 ## License
 

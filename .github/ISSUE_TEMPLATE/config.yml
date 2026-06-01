@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
   - name: 先读贡献指南
-    url: https://github.com/wuzikang/stop-slop-zh/blob/main/CONTRIBUTING.md
+    url: https://github.com/wdkang123/stop-slop-zh/blob/main/CONTRIBUTING.md
     about: 提交短语、示例或场景规则前，请先确认项目边界。
+  - name: Skill 设计原则
+    url: https://github.com/wdkang123/stop-slop-zh/blob/main/docs/SKILL-DESIGN.zh.md
+    about: 了解为什么这是 Skill，不是 AI 检测器或禁用词库。

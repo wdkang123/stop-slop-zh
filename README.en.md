@@ -2,6 +2,8 @@
 
 [中文](README.md) | [English](README.en.md)
 
+[![Validate docs](https://github.com/wdkang123/stop-slop-zh/actions/workflows/validate.yml/badge.svg)](https://github.com/wdkang123/stop-slop-zh/actions/workflows/validate.yml)
+
 A Chinese LLM writing skill for reducing predictable model voice, template prose, public-account rhetoric, report boilerplate, fake depth, and vague abstraction.
 
 `stop-slop-zh` is not an AI detector. It does not judge who wrote the text. It helps LLMs write and edit Chinese prose with fewer predictable AI patterns.
@@ -131,6 +133,8 @@ See [references/phrases.zh.md](references/phrases.zh.md), [references/structures
 Please do not submit “this word is AI” by itself. A good contribution explains why the expression may be a problem, when it should be removed, when it should be kept, and includes before/after examples.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+GitHub issue and PR templates are included. Suggested repository About metadata is in [.github/REPOSITORY-METADATA.yml](.github/REPOSITORY-METADATA.yml).
 
 ## License
 

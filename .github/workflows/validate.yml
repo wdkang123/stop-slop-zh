@@ -1,0 +1,117 @@
+name: Validate docs
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate Skill structure
+        run: |
+          node <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+
+          const required = [
+            'SKILL.md',
+            'README.md',
+            'README.en.md',
+            'LICENSE',
+            'references/phrases.zh.md',
+            'references/structures.zh.md',
+            'references/examples.zh.md',
+            'references/false-positives.zh.md',
+            'references/scoring.zh.md',
+            'references/genres/tech-blog.zh.md',
+            'references/genres/report.zh.md',
+            'references/genres/personal-essay.zh.md',
+            'references/genres/product-analysis.zh.md',
+            'references/genres/social-media.zh.md',
+            'samples/tech.before.md',
+            'samples/tech.after.md',
+            'samples/report.before.md',
+            'samples/report.after.md',
+            'samples/personal.before.md',
+            'samples/personal.after.md',
+            'docs/USAGE.zh.md',
+            'docs/SKILL-DESIGN.zh.md',
+          ];
+
+          const fail = (message) => {
+            console.error(message);
+            process.exitCode = 1;
+          };
+
+          for (const file of required) {
+            if (!fs.existsSync(file)) fail(`Missing required file: ${file}`);
+          }
+
+          const skill = fs.readFileSync('SKILL.md', 'utf8');
+          const skillLines = skill.trimEnd().split(/\r?\n/).length;
+          if (skillLines < 60 || skillLines > 100) {
+            fail(`SKILL.md should stay between 60 and 100 lines; got ${skillLines}`);
+          }
+
+          const expectedDescription = 'description: Remove predictable AI writing patterns from Chinese prose. Use when drafting, editing, rewriting, or reviewing Chinese blogs, reports, essays, product analysis, and social posts to make them specific, natural, and authorial without changing facts.';
+          if (!skill.includes('name: stop-slop-zh')) fail('SKILL.md missing expected name.');
+          if (!skill.includes(expectedDescription)) fail('SKILL.md description drifted.');
+          if (!skill.includes('not an AI detector')) fail('SKILL.md must state that this is not an AI detector.');
+          if (!skill.includes('references/false-positives.zh.md')) fail('SKILL.md must load false positives when needed.');
+
+          const readme = fs.readFileSync('README.md', 'utf8');
+          if (!readme.includes('stop-slop-zh` is not an AI detector')) {
+            fail('README.md must clearly state that stop-slop-zh is not an AI detector.');
+          }
+
+          const falsePositives = fs.readFileSync('references/false-positives.zh.md', 'utf8');
+          const falsePositiveCount = (falsePositives.match(/^## “/gm) || []).length;
+          if (falsePositiveCount < 20) {
+            fail(`Expected at least 20 false-positive entries; got ${falsePositiveCount}`);
+          }
+
+          const forbiddenPaths = [
+            'references/tech-blog.zh.md',
+            'references/report.zh.md',
+            'references/personal-essay.zh.md',
+            'references/product-analysis.zh.md',
+            'references/domain-guides.zh.md',
+            'references/native-chinese.zh.md',
+            'samples/blog.before.md',
+            'samples/blog.after.md',
+          ];
+
+          const walk = (dir) => {
+            const out = [];
+            for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+              if (entry.name === '.git') continue;
+              const full = path.join(dir, entry.name);
+              if (entry.isDirectory()) out.push(...walk(full));
+              else out.push(full);
+            }
+            return out;
+          };
+
+          for (const file of walk('.').filter((f) => f.endsWith('.md') || f.endsWith('.yml') || f.endsWith('.yaml'))) {
+            const text = fs.readFileSync(file, 'utf8');
+            const normalized = file.replace(/\\/g, '/');
+            if (/[ \t]$/m.test(text)) fail(`Trailing whitespace in ${file}`);
+            if (normalized !== '.github/workflows/validate.yml') {
+              for (const forbidden of forbiddenPaths) {
+                if (text.includes(forbidden)) fail(`Forbidden old path "${forbidden}" found in ${file}`);
+              }
+            }
+          }
+
+          if (process.exitCode) process.exit(process.exitCode);
+          console.log('Skill docs validation passed.');
+          NODE

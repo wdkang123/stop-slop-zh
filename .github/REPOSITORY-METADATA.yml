@@ -1,0 +1,17 @@
+# Suggested GitHub repository metadata.
+# Apply these manually in GitHub repository settings if desired.
+
+description: Chinese LLM writing Skill for reducing predictable AI prose patterns without changing facts or author voice.
+homepage: https://github.com/wdkang123/stop-slop-zh
+topics:
+  - chinese-writing
+  - llm-skill
+  - prompt-engineering
+  - writing-style-guide
+  - ai-writing
+  - chinese-prose
+  - claude-skill
+  - chatgpt
+  - cursor
+  - codex
+  - stop-slop
